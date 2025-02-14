@@ -1,3 +1,6 @@
-Welcome to the P1_Scanner_ wiki!
+# Welcome to the P1_Scanner_ wiki!
+### This is our menu: 
 
-This is our menu: [Deliverable 1](https://github.com/slopma/P1_Scanner_/wiki/Deliverable-1)
+
+#### Deliverables:
+* [Deliverable 1](https://github.com/slopma/P1_Scanner_/wiki/Deliverable-1)
