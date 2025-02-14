@@ -1,5 +1,5 @@
 # Welcome to the P1_Scanner_ wiki!
-### This is our menu: 
+### This is the menu
 
 
 #### Deliverables:
