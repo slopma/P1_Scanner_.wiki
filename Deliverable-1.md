@@ -28,7 +28,6 @@
 > * Profesionales que desean digitalizar y mejorar su CV.
 > * Empresas que requieren almacenamiento y búsqueda rápida de perfiles.
 > #### 1.3.4 Limitations
-> * Requiere conexión a internet para el análisis en la nube.
 > * OCR puede verse afectado por la calidad del documento escaneado.
 > * Actualmente solo compatible con Android.
 ### 1.4 Definitions
