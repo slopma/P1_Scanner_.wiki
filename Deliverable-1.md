@@ -14,7 +14,7 @@ El propósito de este documento es definir los requisitos del proyecto "Scanner 
 
 ### 1.3 Product overview
 > #### 1.3.1 Product perspective
-      HELO
+"Scanner CV" es una aplicación independiente diseñada para funcionar en dispositivos Android. Se integrará con servicios en la nube para almacenamiento y análisis avanzado.
 > #### 1.3.2 Product functions
 > #### 1.3.3 User characteristics
 > #### 1.3.4 Limitations
