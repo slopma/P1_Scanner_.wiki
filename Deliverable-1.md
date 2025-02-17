@@ -41,7 +41,7 @@
 > * Documentación oficial de Dart: [https://dart.dev/](https://dart.dev/)
 ## 3. Specific requirements
 ### 3.1 External interfaces
-> * Cámara y galía del dispositivo para capturar CV.
+> * Cámara y galería del dispositivo para capturar CV.
 > * API para OCR.
 > * Almacenamiento en Firebase o similar.
 ### 3.2 Functions
