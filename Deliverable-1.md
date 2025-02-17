@@ -1,6 +1,7 @@
 # Documentación del Proyecto
 
 ## 1. Introduction
+El propósito de este documento es definir los requisitos del proyecto "Scanner CV", una aplicación móvil desarrollada con Flutter y Dart que permite escanear currículums y extraer información relevante mediante inteligencia artificial (IA) y reconocimiento de texto (OCR).
 ### 1.1 Purpose
 ### 1.2 Scope
 ### 1.3 Product overview
