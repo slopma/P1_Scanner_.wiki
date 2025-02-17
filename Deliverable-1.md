@@ -16,7 +16,17 @@ El propósito de este documento es definir los requisitos del proyecto "Scanner 
 > #### 1.3.1 Product perspective
 "Scanner CV" es una aplicación independiente diseñada para funcionar en dispositivos Android. Se integrará con servicios en la nube para almacenamiento y análisis avanzado.
 > #### 1.3.2 Product functions
+* Escaneo de CV en papel y digital.
+* Extracción de información relevante con IA.
+* Clasificación automática de experiencia laboral y habilidades.
+* Análisis de imagen para asociarla con el perfil del candidato.
+* Exportación de datos en formatos JSON, CSV y PDF.
 > #### 1.3.3 User characteristics
+Los usuarios principales serán:
+
+* Reclutadores que buscan automatizar la evaluación de candidatos.
+* Profesionales que desean digitalizar y mejorar su CV.
+* Empresas que requieren almacenamiento y búsqueda rápida de perfiles.
 > #### 1.3.4 Limitations
 ### 1.4 Definitions
 
