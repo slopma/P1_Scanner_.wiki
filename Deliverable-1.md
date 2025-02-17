@@ -39,11 +39,10 @@
 ## 2. References
 > * Documentación oficial de Flutter: [https://flutter.dev/](https://flutter.dev/)
 > * Documentación oficial de Dart: [https://dart.dev/](https://dart.dev/)
-> * Google Cloud Vision para OCR: [https://cloud.google.com/vision](https://cloud.google.com/vision)
 ## 3. Specific requirements
 ### 3.1 External interfaces
 > * Cámara y galía del dispositivo para capturar CV.
-> * API de Google Cloud Vision para OCR.
+> * API para OCR.
 > * Almacenamiento en Firebase o similar.
 ### 3.2 Functions
 > Captura de imagen o selección de archivo.
