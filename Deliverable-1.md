@@ -39,27 +39,27 @@
 > * Documentación oficial de Flutter: [https://flutter.dev/](https://flutter.dev/)
 > * Documentación oficial de Dart: [https://dart.dev/](https://dart.dev/)
 ## 3. Specific requirements
-### 3.1 External interfaces
-> * Cámara y galería del dispositivo para capturar CV.
-> * API para OCR.
-> * Almacenamiento en Firebase o similar.
-### 3.2 Functions
-> Captura de imagen o selección de archivo.
-> Procesamiento y extracción de texto.
-> Análisis y organización de la información.
-> Exportación y guardado de datos.
-### 3.3 Usability Requirements
-> Interfaz intuitiva y fácil de usar.
-> Tiempo de respuesta rápido.
-> Integración con otras aplicaciones (como gestores de documentos).
-### 3.4 Performance requirements
-> OCR con una precisión mínima del 90%.
-> Procesamiento de CV en menos de 10 segundos.
-> Soporte para documentos de hasta 5 MB.
-### 3.5 Logical database requirements
-> Almacenamiento de perfiles procesados.
-> Indexación de datos para búsqueda rápida.
-### 3.6 Design constraints
-> Uso de Flutter y Dart para compatibilidad.
-> API externas limitadas a Google Cloud Vision y Firebase.
-> Seguridad en la transmisión y almacenamiento de datos.
+> ### 3.1 External interfaces
+> > * Cámara y galería del dispositivo para capturar CV.
+> > * API para OCR.
+> > * Almacenamiento en Firebase o similar.
+> ### 3.2 Functions
+> > Captura de imagen o selección de archivo.
+> > Procesamiento y extracción de texto.
+> > Análisis y organización de la información.
+> > Exportación y guardado de datos.
+> ### 3.3 Usability Requirements
+> > Interfaz intuitiva y fácil de usar.
+> > Tiempo de respuesta rápido.
+> > Integración con otras aplicaciones (como gestores de documentos).
+> ### 3.4 Performance requirements
+> > OCR con una precisión mínima del 90%.
+> > Procesamiento de CV en menos de 10 segundos.
+> > Soporte para documentos de hasta 5 MB.
+> ### 3.5 Logical database requirements
+> > Almacenamiento de perfiles procesados.
+> > Indexación de datos para búsqueda rápida.
+> ### 3.6 Design constraints
+> > Uso de Flutter y Dart para compatibilidad.
+> > API externas limitadas a Google Cloud Vision y Firebase.
+> > Seguridad en la transmisión y almacenamiento de datos.
