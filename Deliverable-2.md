@@ -1,4 +1,4 @@
-# Documentación del Proyecto
+# Functionality preview 
 ## 1. Architecture & Data
 > ### 1.1 Deployment Diagram
 > > El texto va aquí
