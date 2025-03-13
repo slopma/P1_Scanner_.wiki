@@ -25,14 +25,13 @@
 > > *Obstáculo: 
 
 > > #### Sara López Marín:
-> > *Semana pasada: Creé el frontend básico con React y conecté algunos componentes con la API.
-> > *Semana actual: Trabajaré en la interfaz para subir hojas de vida.
+> > *Semana pasada: Trabajaré en la interfaz para subir hojas de vida.
+> > *Semana actual: Mejoraré la extracción de información de los CVs usando modelos más avanzados.
 > > *Obstáculo: Aún no logro que el backend procese correctamente los archivos PDF.
 
 > > #### Paula Inés Llanos: 
 > > *Semana pasada: 
-> > *Semana actual: Mejoraré la extracción de información de los CVs usando modelos más avanzados.
-> > *Obstáculo: 
+> > *Semana actual: 
 
 > > #### Samuel Rivero:
 > > *Semana pasada: 
