@@ -61,4 +61,9 @@
 > > * Trabajar sin revisar bien los requerimientos antes de empezar.
 > > * Ignorar las pruebas hasta el último momento.
 
+> > #### Backlog
+> > Evidencia del Backlog del equipo, donde se describen y asignan las tareas. Están separadas por lo que no hay definido aún, las tareas en progreso y las que están terminadas. 
+![image](https://github.com/user-attachments/assets/6b293c3e-fa48-426b-b2f8-8b1c7ee9644f)
+
+
 
