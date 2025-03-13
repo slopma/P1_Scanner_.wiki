@@ -30,8 +30,8 @@
 > > * Obstáculo: Aún no logro que el backend procese correctamente los archivos PDF.
 
 > > #### Paula Inés Llanos: 
-> > * Semana pasada: 
-> > * Semana actual: 
+> > * Semana pasada: Trabajé back y interfaz en las funcionalidades de tomar una foto de la hoja de vida, y también en la de subir un documento con la hoja de vida desde los archivos del dispositivo, y que esta información se pueda guardar en nuestra base de datos. También la implementación de la web con firebase.
+> > * Semana actual: Estoy trabajando en todo lo relacionado a OCR para que se pueda analizar correctamente la información del archivo de la hoja de vida.
 
 > > #### Samuel Rivero:
 > > * Semana pasada: 
