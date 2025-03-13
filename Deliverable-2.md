@@ -11,7 +11,7 @@
 ## 3. Readme File 
 > > El texto va aquí 
 ## 4. Video
-> > El texto va aquí 
+> > Enlace del video realizado: _https://drive.google.com/file/d/1rjyCtdCZJsShUdynDVoeIYKqMptAJonz/view?usp=sharing_
 ## 5. Project Management
 > ###  5.1 Preguntas individuales (tipo Scrum)
 > > Cada miembro del equipo debe responder a estas tres preguntas en cada reunión semanal:
@@ -39,7 +39,7 @@
 > > * Obstáculo: 
 
 > ###  5.2 Retrospectiva del Sprint
-Cada cierto tiempo, el equipo debe reflexionar sobre cómo mejorar el trabajo en equipo. Para esto, respondimos estas tres preguntas:
+> > Cada cierto tiempo, el equipo debe reflexionar sobre cómo mejorar el trabajo en equipo. Para esto, respondimos estas tres preguntas:
 > > * ¿Qué debemos seguir haciendo? (buenas prácticas que funcionan)
 > > * ¿Qué debemos empezar a hacer? (nuevas mejoras en el proceso)
 > > * ¿Qué debemos dejar de hacer? (errores o cuellos de botella)
