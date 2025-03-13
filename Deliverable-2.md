@@ -31,7 +31,8 @@
 
 > > #### Paula Inés Llanos: 
 > > * Semana pasada: Trabajé back en las funcionalidades de tomar una foto de la hoja de vida, y también en la de subir un documento con la hoja de vida desde los archivos del dispositivo, y que esta información se pueda guardar en nuestra base de datos. También la implementación de la web con firebase.
-> > * Semana actual: Estoy trabajando en todo lo relacionado a OCR para que se pueda analizar correctamente la información del archivo de la hoja de vida.
+> > * Semana actual: Estoy investigando todo lo relacionado a OCR para que se pueda analizar correctamente la información del archivo de la hoja de vida.
+> > * Obstáculo: Tengo dificultades para implementar OCR.
 
 > > #### Samuel Rivero:
 > > * Semana pasada: 
