@@ -7,7 +7,7 @@
 > ### 1.3 Data Model
 > > El texto va aquí
 ## 2. Mockups
-> El texto va aquí
+> ![image](https://github.com/kirbchy/scanner/blob/main/Mockups.png)
 ## 3. Readme File 
 > > El texto va aquí 
 ## 4. Video
