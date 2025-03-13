@@ -5,7 +5,9 @@
 > ### 1.2 Component Diagram 
 > > ![image](https://github.com/kirbchy/scanner/blob/main/DiagramaComponentes.drawio.png)
 > ### 1.3 Data Model
-> > El texto va aquí
+> > Este modelo de datos gestiona usuarios y sus perfiles digitales, vinculándolos con un sistema de procesamiento que maneja información. Un usuario puede crear un perfil digital, el cual se asocia a procesos de análisis en el sistema de procesamiento. Además, los procesos pueden incluir archivos de audio, documentos y formularios, cada uno con su respectiva información y fecha de subida o envío.
+> > ![DATA MODEL](https://github.com/user-attachments/assets/f49aecf4-7f7f-4133-bbb6-220547d9d81f)
+
 ## 2. Mockups
 > ![image](https://github.com/kirbchy/scanner/blob/main/Mockups.png)
 ## 3. Readme File 
