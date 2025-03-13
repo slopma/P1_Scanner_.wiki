@@ -3,7 +3,7 @@
 > ### 1.1 Deployment Diagram
 > > El texto va aquí
 > ### 1.2 Component Diagram 
-> > El texto va aquí
+> > ![image](https://github.com/kirbchy/scanner/blob/main/DiagramaComponentes.drawio.png)
 > ### 1.3 Data Model
 > > El texto va aquí
 ## 2. Mockups
