@@ -1,7 +1,9 @@
 # Functionality preview 
 ## 1. Architecture & Data
 > ### 1.1 Deployment Diagram
-> > El texto va aquí
+> > Este modelo de despliegue describe la interacción entre una aplicación Flutter y los servicios backend que gestiona. La aplicación en el dispositivo del usuario se conecta a Firebase, que aloja la versión web de la app, y a Supabase, que maneja la autenticación y las consultas a la base de datos. Supabase, a su vez, interactúa con un servidor de base de datos PostgreSQL para almacenar y recuperar información. La comunicación entre estos elementos se realiza mediante protocolos seguros como HTTPS, asegurando una gestión eficiente de la autenticación, el acceso a datos y la conexión nativa a la base de datos.
+![Diagrama de Despliegue Scanner (4)](https://github.com/user-attachments/assets/57589495-b13f-4616-a25a-2d75df120ece)
+
 > ### 1.2 Component Diagram 
 > > ![COMP DIAGRAM]()
 > ### 1.3 Data Model
