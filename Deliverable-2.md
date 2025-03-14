@@ -3,7 +3,7 @@
 > ### 1.1 Deployment Diagram
 > > El texto va aquí
 > ### 1.2 Component Diagram 
-> > ![image](https://github.com/kirbchy/scanner/blob/main/DiagramaComponentes.drawio.png)
+> > ![COMP DIAGRAM]()
 > ### 1.3 Data Model
 > > Este modelo de datos gestiona usuarios y sus perfiles digitales, vinculándolos con un sistema de procesamiento que maneja información. Un usuario puede crear un perfil digital, el cual se asocia a procesos de análisis en el sistema de procesamiento. Además, los procesos pueden incluir archivos de audio, documentos y formularios, cada uno con su respectiva información y fecha de subida o envío.
 > > ![DATA MODEL](https://github.com/user-attachments/assets/f49aecf4-7f7f-4133-bbb6-220547d9d81f)
@@ -57,7 +57,7 @@
 > > * Integraciones de las HU que hemos desarrollado hasta el momento. 
 > > * Definir criterios más claros para evaluar el procesamiento de los CVs.
 > > * Trabajar en SupaBase y allí subir todos los datos. 
-> > * Trabajar el fornt. 
+> > * Trabajar el front. 
 > > * Implementar IA. 
 
 > > #### Dejar de hacer:
