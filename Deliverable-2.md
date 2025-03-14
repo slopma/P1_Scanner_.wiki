@@ -13,11 +13,11 @@
 
 ## 2. Mockups
 > ### Móvil
-![image](https://github.com/user-attachments/assets/8e80836c-075f-4fa1-9047-08bceac44931)
-![image](https://github.com/user-attachments/assets/8034aaed-b087-4b85-a743-bdf5494a35a8)
-![image](https://github.com/user-attachments/assets/1ff4eba7-97c2-49bb-8bf4-61c34bd070d0)
-### Web
-![image](https://github.com/user-attachments/assets/dfc01b59-47f0-4499-8ec8-815b35157921)
+> ![image](https://github.com/user-attachments/assets/8e80836c-075f-4fa1-9047-08bceac44931)
+> ![image](https://github.com/user-attachments/assets/8034aaed-b087-4b85-a743-bdf5494a35a8)
+> ![image](https://github.com/user-attachments/assets/1ff4eba7-97c2-49bb-8bf4-61c34bd070d0)
+> ### Web
+> ![image](https://github.com/user-attachments/assets/dfc01b59-47f0-4499-8ec8-815b35157921)
 
 ## 3. Readme File 
 > > El texto va aquí 
