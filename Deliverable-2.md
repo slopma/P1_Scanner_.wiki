@@ -5,6 +5,7 @@
 ![Diagrama de Despliegue Scanner (4)](https://github.com/user-attachments/assets/57589495-b13f-4616-a25a-2d75df120ece)
 
 > ### 1.2 Component Diagram 
+> > Este diagrama muestra el funcionamiento de la aplicación web en la que Firebase Hosting se encarga únicamente de hospedar el contenido, sin participar en la lógica de la aplicación. El backend, se encarga de procesar la información y coordinar la comunicación, mientras que Supabase se utiliza para gestionar el inicio de sesión de los usuarios y almacenar los datos.
 > > ![COMP DIAGRAM](https://github.com/kirbchy/scanner/blob/main/DiagramaComponentes-Page-1.drawio.png)
 > ### 1.3 Data Model
 > > Este modelo de datos gestiona usuarios y sus perfiles digitales, vinculándolos con un sistema de procesamiento que maneja información. Un usuario puede crear un perfil digital, el cual se asocia a procesos de análisis en el sistema de procesamiento. Además, los procesos pueden incluir archivos de audio, documentos y formularios, cada uno con su respectiva información y fecha de subida o envío.
