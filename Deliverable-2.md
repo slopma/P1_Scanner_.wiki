@@ -12,9 +12,9 @@
 > > ![DATA MODEL](https://github.com/user-attachments/assets/f49aecf4-7f7f-4133-bbb6-220547d9d81f)
 
 ## 2. Mockups
-> ![image](https://github.com/user-attachments/assets/cb215468-1209-4f7e-a2be-094082d8bbee)
-![image](https://github.com/user-attachments/assets/94da5e8d-cf6f-4fa6-9507-06b6bc70e1b8)
-![image](https://github.com/user-attachments/assets/49eb36ae-35f6-41f1-8622-309bf77a8149)
+> ![image](https://github.com/user-attachments/assets/209cca78-4f35-44ce-9dbd-2d066c14d9fc)
+![image](https://github.com/user-attachments/assets/75c63b07-862a-40c3-a295-025e3e51b2b4)
+![image](https://github.com/user-attachments/assets/1ff4eba7-97c2-49bb-8bf4-61c34bd070d0)
 
 ## 3. Readme File 
 > > El texto va aquí 
