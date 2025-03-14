@@ -89,9 +89,9 @@
 > > * 3. ¿Tienes algún obstáculo?
 
 > > #### Luis Alejandro Castrillón:
-> > * Semana pasada: 
-> > * Semana actual: 
-> > * Obstáculo: 
+> > * Semana pasada: Trabajé en el login de los usuarios
+> > * Semana actual: Incorporé mi parte en hosting y en Supabase
+> > * Obstáculo: Falta de conocimiento de autenticación de usuarios y como se maneja la incorporación del hosting y la BD
 
 > > #### Sara López Marín:
 > > * Semana pasada: Trabajé en la interfaz para subir hojas de vida.
