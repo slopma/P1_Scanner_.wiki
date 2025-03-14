@@ -24,7 +24,7 @@
 ## 3. Readme File 
 > > ### **1. Clonar el repositorio desde GitHub**  
 > > ```sh
-> > git clone https://github.com/usuario/repositorio.git
+> > git clone git clone https://github.com/usuario/repositorio.git
 > > cd repositorio
 > > ```
 > > 
