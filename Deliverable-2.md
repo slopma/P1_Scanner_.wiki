@@ -13,7 +13,7 @@
 
 ## 2. Mockups
 > ![image](https://github.com/user-attachments/assets/209cca78-4f35-44ce-9dbd-2d066c14d9fc)
-![image](https://github.com/user-attachments/assets/75c63b07-862a-40c3-a295-025e3e51b2b4)
+![image](https://github.com/user-attachments/assets/8034aaed-b087-4b85-a743-bdf5494a35a8)
 ![image](https://github.com/user-attachments/assets/1ff4eba7-97c2-49bb-8bf4-61c34bd070d0)
 
 ## 3. Readme File 
