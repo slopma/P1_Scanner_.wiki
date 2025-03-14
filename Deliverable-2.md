@@ -18,7 +18,7 @@
 > ![image](https://github.com/user-attachments/assets/1ff4eba7-97c2-49bb-8bf4-61c34bd070d0)
 > ### Desktop
 > ![image](https://github.com/user-attachments/assets/9eae6288-42a0-4a60-89c2-0b8323636143)
-> ![image](https://github.com/user-attachments/assets/de9114c1-9497-40b5-ae05-6f2433c5a829)
+> ![image](https://github.com/user-attachments/assets/a45ddc71-6eb9-47de-808a-8c530393d7b2)
 > ![image](https://github.com/user-attachments/assets/bbeefe74-7b14-4da7-b259-2916b6bf238f)
 
 ## 3. Readme File 
