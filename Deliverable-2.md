@@ -37,9 +37,9 @@
 > > * Obstáculo: Tengo dificultades para implementar OCR.
 
 > > #### Samuel Rivero:
-> > * Semana pasada: 
-> > * Semana actual: 
-> > * Obstáculo: 
+> > * Semana pasada: La semana pasada estuve trabajando en el backend para que los audios ya no se guardaran de manera temporal en la web para reproducirlos sino que ahora se guardan en Supabase y se maneja una persistencia de los audios para después hacer toda la parte de convertir el audio al texto que necesitamos para las hojas de vida.
+> > * Semana actual: He estado investigando e intentando implementar como pasar el audio a texto con el objetivo de tener los datos necesarios para las hojas de vida.
+> > * Obstáculo: Dificultad con el manejo de librerías y de los datos.
 
 > ###  5.2 Retrospectiva del Sprint
 > > Cada cierto tiempo, el equipo debe reflexionar sobre cómo mejorar el trabajo en equipo. Para esto, respondimos estas tres preguntas:
