@@ -12,7 +12,10 @@
 > > ![DATA MODEL](https://github.com/user-attachments/assets/f49aecf4-7f7f-4133-bbb6-220547d9d81f)
 
 ## 2. Mockups
-> ![image](https://github.com/kirbchy/scanner/blob/main/Mockups.png)
+> ![image](https://github.com/user-attachments/assets/cb215468-1209-4f7e-a2be-094082d8bbee)
+![image](https://github.com/user-attachments/assets/94da5e8d-cf6f-4fa6-9507-06b6bc70e1b8)
+![image](https://github.com/user-attachments/assets/49eb36ae-35f6-41f1-8622-309bf77a8149)
+
 ## 3. Readme File 
 > > El texto va aquí 
 ## 4. Video
