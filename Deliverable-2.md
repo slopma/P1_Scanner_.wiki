@@ -12,7 +12,7 @@
 > > ![DATA MODEL](https://github.com/user-attachments/assets/f49aecf4-7f7f-4133-bbb6-220547d9d81f)
 
 ## 2. Mockups
-> ### Móvil
+> ### Phone
 > ![image](https://github.com/user-attachments/assets/03fb3fb0-5596-4dc3-a045-73dbe57f4c78)
 > ![image](https://github.com/user-attachments/assets/8034aaed-b087-4b85-a743-bdf5494a35a8)
 > ![image](https://github.com/user-attachments/assets/1ff4eba7-97c2-49bb-8bf4-61c34bd070d0)
@@ -22,19 +22,19 @@
 > ![image](https://github.com/user-attachments/assets/bbeefe74-7b14-4da7-b259-2916b6bf238f)
 
 ## 3. Readme File 
-> > ### **1. Clonar el repositorio desde GitHub**  
+> > ### **1. Clone repository from GitHub**  
 > > ```sh
 > > git clone git clone https://github.com/usuario/repositorio.git
-> > cd repositorio
+> > cd repository
 > > ```
 > > 
-> > ### **2. Instalar las dependencias de Flutter**  
+> > ### **2. Install Flutter dependencies**  
 > > ```sh
 > > flutter pub get
 > > ```
 > > 
-> > ### **3. Configurar las variables de entorno**  
-> > 1. Crear un archivo **`.env`** en la raíz del proyecto.  
+> > ### **3. Configure environment variables**  
+> > 1. Make a **`.env`** file in the root of the project.  
 > > 2. Agregar las siguientes líneas con las credenciales de Supabase:  
 > >    ```env
 > >    SUPABASE_URL=https://su-proyecto.supabase.co
