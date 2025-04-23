@@ -31,51 +31,9 @@
 
 
 > ###  5.2 Weekly Meetings
-> > Cada miembro del equipo debe responder a estas tres preguntas en cada reunión semanal:
-> > * 1. ¿Qué hiciste la semana pasada?
-> > * 2. ¿Qué harás esta semana?
-> > * 3. ¿Tienes algún obstáculo?
 
-> > #### Luis Alejandro Castrillón:
-> > * Semana pasada: Trabajé en el login de los usuarios
-> > * Semana actual: Incorporé mi parte en hosting y en Supabase
-> > * Obstáculo: 
-
-> > #### Sara López Marín:
-> > * Semana pasada: Trabajé en la interfaz para subir hojas de vida.
-> > * Semana actual: Mejoraré la extracción de información de los CVs usando modelos más avanzados.
-> > * Obstáculo: Aún no logro que el backend procese correctamente los archivos PDF.
-
-> > #### Paula Inés Llanos: 
-> > * Semana pasada: Trabajé back en las funcionalidades de tomar una foto de la hoja de vida, y también en la de subir un documento con la hoja de vida desde los archivos del dispositivo, y que esta información se pueda guardar en nuestra base de datos. También la implementación de un hosting web con firebase.
-> > * Semana actual: Estoy investigando todo lo relacionado a OCR para que se pueda analizar correctamente la información del archivo de la hoja de vida.
-> > * Obstáculo: Tengo dificultades para implementar OCR.
-
-> > #### Samuel Rivero:
-> > * Semana pasada: La semana pasada estuve trabajando en el backend para que los audios ya no se guardaran de manera temporal en la web para reproducirlos sino que ahora se guardan en Supabase y se maneja una persistencia de los audios para después hacer toda la parte de convertir el audio al texto que necesitamos para las hojas de vida.
-> > * Semana actual: He estado investigando e intentando implementar como pasar el audio a texto con el objetivo de tener los datos necesarios para las hojas de vida.
-> > * Obstáculo: Dificultad con el manejo de librerías y de los datos.
 
 > ###  5.3 Retrospective
-> > Cada cierto tiempo, el equipo debe reflexionar sobre cómo mejorar el trabajo en equipo. Para esto, respondimos estas tres preguntas:
-> > * ¿Qué debemos seguir haciendo? (buenas prácticas que funcionan)
-> > * ¿Qué debemos empezar a hacer? (nuevas mejoras en el proceso)
-> > * ¿Qué debemos dejar de hacer? (errores o cuellos de botella)
-
-> > #### Seguir haciendo:
-> > * Documentar cada cambio en GitHub con descripciones claras.
-> > * Mantener reuniones cortas pero efectivas.
-
-> > #### Empezar a hacer:
-> > * Integraciones de las HU que hemos desarrollado hasta el momento. 
-> > * Definir criterios más claros para evaluar el procesamiento de los CVs.
-> > * Trabajar en SupaBase y allí subir todos los datos. 
-> > * Trabajar el front. 
-> > * Implementar IA. 
-
-> > #### Dejar de hacer:
-> > * Trabajar sin revisar bien los requerimientos antes de empezar.
-> > * Ignorar las pruebas hasta el último momento.
 
 
 
