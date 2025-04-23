@@ -2,15 +2,19 @@
 ## 1. Architecture & Data
 > ### 1.1 Deployment Diagram
 > > This deployment model describes the interaction between a Flutter application and the backend services it manages. The application on the user's device connects to Firebase, which hosts the web version of the app, and Supabase, which handles authentication and database queries. Supabase, in turn, interacts with a PostgreSQL database server to store and retrieve information. Communication between these elements is done through secure protocols such as HTTPS, ensuring efficient management of authentication, data access and native connection to the database.
-![Deployment Diagram Scanner (4)](https://github.com/user-attachments/assets/57589495-b13f-4616-a25a-2d75df120ece)
+> >
+> > ![Deployment Diagram Scanner (4)](https://github.com/user-attachments/assets/57589495-b13f-4616-a25a-2d75df120ece)
 
 > ### 1.2 Component Diagram 
 > > This diagram shows the operation of the web application, where Firebase Hosting is solely responsible for hosting the content and does not participate in the application logic. The backend is responsible for processing information and coordinating communications, while Firebase is used to manage user logins and store data.
+> >
 > > ![COMP DIAGRAM](https://github.com/kirbchy/scanner/blob/main/DiagramaComponentes-Page-1.drawio%20(1).png)
 
 > ### 1.3 Data Model
 > > This data model manages users and their digital profiles, linking them to a processing system that handles information. A user can create a digital profile, which is associated with analysis processes in the processing system. Processes can also include audio files, documents, and forms, each with its respective information and upload or submission date.
-> > ![DATA MODEL](https://github.com/user-attachments/assets/f49aecf4-7f7f-4133-bbb6-220547d9d81f)
+> >
+> > ![DATA MODEL](https://github.com/user-attachments/assets/cc07afbc-2a8b-4af6-9133-938c2ec23eeb)
+
 
 ## 2. Corporate Image
 > ### Corporate image proposal
