@@ -122,7 +122,10 @@
 ## 5. Project Management
 
 > ###  5.1  Backlog
-> > Evidencia del Backlog del equipo, donde se describen y asignan las tareas. Están separadas por lo que no hay definido aún, las tareas en progreso y las que están terminadas (por ahora).
+> > The project backlog is a crucial component of our project management approach, helping to organize and prioritize tasks throughout the development process. It includes all the necessary tasks and user stories required to complete the Scanner de Hojas de Vida application. Tasks are categorized into three main sections: Not yet defined, In Progress, and Completed. Each task is assigned to the relevant team member and prioritized according to its importance and urgency.
+> > 
+> > The backlog is continuously updated on a weekly basis during our Agile sprints. As part of this iterative process, tasks are reviewed, reassigned if necessary, and adjusted to ensure alignment with the project's goals. The backlog also serves as a tool for tracking progress and making informed decisions about upcoming work.
+> > 
 > > ![image](https://github.com/user-attachments/assets/ae543711-205e-4183-b1f2-3a1b0c19c5ab)
 
 
