@@ -17,12 +17,67 @@
 
 
 ## 2. Corporate Image
-> ### Corporate image proposal
+> ### Proposal 
+> > The brand identity of the Scanner de Hojas de Vida project was developed with clarity, accessibility, and professionalism in mind. We created this logo with the help of Artificial Intelligence, which is one of the best allies we have for the development of our project.
+> >
 > ![e0ea5f96-6d3a-464f-aa3e-57c52e826e68](https://github.com/user-attachments/assets/16d1a5ca-53fc-4f25-b313-82a1af12f374)
+>>
+> ###  Interface Preview with Branding:
+> > Branding elements have not yet been fully integrated into the user interface. However, we have successfully integrated the entire color palette and text styling (only the logo is missing); this ensures consistency across the platform and contributes to a professional and reliable user experience.
+
 
 
 ## 3. Repository
-> > EL TEXTO AQUÍ
+> > > The GitHub repository centralizes all the source code, documentation, diagrams, and version control of the Scanner de Hojas de Vida project. All team members contribute actively, and commits include descriptive messages to facilitate traceability.
+>
+> 📂 **Repository**: https://github.com/slopma/P1_Scanner_
+>
+> 📝 `README.md` includes:
+>
+> ### 1. Clone repository from GitHub
+> ```sh
+> git clone https://github.com/kirbchy/scanner.git
+> cd scanner
+> ```
+>
+> ### 2. Install Flutter dependencies
+> ```sh
+> flutter pub get
+> ```
+>
+> ### 3. Configure environment variables
+> Create a `.env` file with the following:
+> ```env
+> SUPABASE_URL=https://your-project.supabase.co
+> SUPABASE_ANON_KEY=your-anon-key
+> ```
+> Ensure this file is added to `.gitignore` to prevent exposing sensitive data.
+>
+> ### 4. Load environment variables in `main.dart`
+> ```dart
+> import 'package:flutter_dotenv/flutter_dotenv.dart';
+>
+> void main() async {
+>   await dotenv.load();
+>   runApp(MyApp());
+> }
+> ```
+>
+> ### 5. Install Firebase CLI
+> ```sh
+> npm install -g firebase-tools
+> ```
+>
+> ### 6. Login to Firebase and initialize hosting
+> ```sh
+> firebase login
+> firebase init hosting
+> ```
+>
+> ### 7. Run the application
+> ```sh
+> flutter run
+> ```
 
 ## 4. Format for Acceptance and Usability Testing
 > > EL TEXTO AQUÍ
