@@ -28,7 +28,7 @@
 
 
 ## 3. Repository
-> > > The GitHub repository centralizes all the source code, documentation, diagrams, and version control of the Scanner de Hojas de Vida project. All team members contribute actively, and commits include descriptive messages to facilitate traceability.
+> > The GitHub repository centralizes all the source code, documentation, diagrams, and version control of the Scanner de Hojas de Vida project. All team members contribute actively, and commits include descriptive messages to facilitate traceability.
 >
 > 📂 **Repository**: https://github.com/slopma/P1_Scanner_
 >
@@ -92,7 +92,7 @@
 > ###  5.2 Weekly Meetings
 
 
-> ###  5.3 Retrospective
+> ###  5.3 Retrospectivee
 
 
 
