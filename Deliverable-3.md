@@ -80,7 +80,54 @@
 > ```
 
 ## 4. Format for Acceptance and Usability Testing
-> > EL TEXTO AQUÍ
+> ### Acceptance Testing:
+> > The objective of the acceptance testing was to ensure that users could complete the task of recording and verifying two audios (one with personal information and one with professional information) without issues, following the instructions provided in the interface. The test was conducted with 6 students, all of whom successfully completed the task with a 100% success rate, without encountering critical errors or failures in the application's functionality.
+
+> ### Task:
+> > The user was required to record an audio with their personal information, following the instructions in the interface. After recording, they needed to play it back to confirm that it had been saved correctly. They would then proceed to the next section, where they would record their audio with professional information and follow the same verification process.
+
+> ### Test Results:
+> > All users completed the task successfully within times ranging from 1:54.94 to 4:54.76, with an average execution time of approximately 3 minutes and 10 seconds. The specific execution times were as follows:
+> > - 2:27.22
+> > - 4:54.76
+> > - 4:54
+> > - 2:38.71
+> > - 1:54.94
+> > - 4:11.00
+
+
+ > ###Usability Testing:
+During usability testing, users provided valuable feedback on the application interface. The following recommendations were made to improve the user experience:
+
+Adjust Interface Dimensions: Some users mentioned that certain interface elements do not adjust correctly on different screen sizes, making navigation difficult and causing some buttons and text to not be displayed properly.
+
+Clarify Navigation for Continuation or Recording: Several users found the interface confusing when trying to continue the process or record a new audio. It was suggested that action buttons and instructions be made clearer and more visible.
+
+Change Colors and Typography: Users recommended modifying the color scheme as it felt uncomfortable on the eyes, and some mentioned that the text was not easily readable. A change in the font style and color palette was suggested for better readability.
+
+Implement a "Skip" Button: Some users stated that they did not want to complete all sections and suggested a "Skip" button to allow them to progress without having to fill out all fields. This would also improve the experience by providing more flexibility in the user flow.
+
+Sectional Breakdown of Information: It was suggested that the information should not be requested all at once, but rather broken down into smaller sections. This would make the recording process more manageable and avoid overwhelming the users with too much information at once.
+
+Modify Navigation Arrows: Some users pointed out that the navigation arrows were not intuitive and recommended modifying them to make them clearer and easier to understand.
+
+> ### Conclusion and Next Steps:
+
+Although all users successfully completed the task, several areas for improvement were identified in the user interface that could optimize the overall experience and reduce potential user frustration. Based on this feedback, the following changes will be implemented:
+
+Adjust the interface dimensions and make it more responsive across different screen sizes.
+
+Improve the clarity of action buttons and instructions to avoid confusion when continuing or recording.
+
+Modify the color scheme and font to make the interface more comfortable and readable.
+
+Add a "Skip" button for greater flexibility in user flow.
+
+Break the process into smaller sections to avoid overwhelming the user with too much information at once.
+
+Review and improve the navigation arrows for better user understanding.
+
+This approach will ensure the application is not only functional but also more intuitive and comfortable for the end-user.
 
 ## 5. Project Management
 
