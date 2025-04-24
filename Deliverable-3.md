@@ -146,9 +146,9 @@
 > > * Obstacle: I still can't get the backend to process PDF files correctly and generate real user data.
 
 > > #### Paula Inés Llanos:
-> > * Last week: 
-> > * Current week: 
-> > * Obstacle: 
+> > * Last week: I worked on the persistence of CVs in the database, so that when a user uploads a photo or a CV file, it is directly stored in the Supabase database.
+> > * Current week: I will continue researching how to extract information from CVs using OCR AI APIs.
+> > * Obstacle: I haven't been able to get accurate information from the analyzed CV files or photos.
 
 > > #### Samuel Rivero:
 > > * Last week: 
