@@ -166,10 +166,13 @@
 > > #### Start doing:
 > > * Work on the front end.
 > > * Implement AI 100%
+> > * Improve the form that stores audio information — it's still very rough and we can't do much with the data in its current state. We need to finish and polish that part.
+> > * Handle special characters correctly, especially accented letters and the letter ñ, as they have caused some issues.
 
 > > #### Stop doing:
 > > * Work without thoroughly reviewing the requirements before starting.
 > > * Ignoring testing until the last minute.
+> > * Implementing new functionalities without first properly integrating the existing code.
 
 
 
