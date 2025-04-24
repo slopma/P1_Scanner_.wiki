@@ -130,9 +130,46 @@
 
 
 > ###  5.2 Weekly Meetings
+> > Each team member must answer these three questions at each weekly meeting:
+> > * 1. What did you do last week?
+> > * 2. What will you do this week?
+> > * 3. Do you have any obstacles?
 
+> > #### Luis Alejandro Castrillón:
+> > * Last week:
+> > * This week: 
+> > * Obstacle: 
+
+> > #### Sara López Marín:
+> > * Last week: I worked on the resume upload interface, the integration of the other HUs, and we also worked to improve text extraction and CV generation.
+> > * This week: I will improve information extraction from CVs using more advanced models, with the help of AI and APIs.
+> > * Obstacle: I still can't get the backend to process PDF files correctly and generate real user data.
+
+> > #### Paula Inés Llanos:
+> > * Last week: 
+> > * Current week: 
+> > * Obstacle: 
+
+> > #### Samuel Rivero:
+> > * Last week: 
+> > * Current week: 
+> > * Obstacle: 
 
 > ###  5.3 Retrospectivee
+> >
+> > #### Continue doing:
+> > * Document each change on GitHub with clear descriptions.
+> > * Keep meetings short but effective.
+> > * Integrate the HUs we've developed so far.
+> > * Work in SupaBase and upload all data there.
+
+> > #### Start doing:
+> > * Work on the front end.
+> > * Implement AI 100%
+
+> > #### Stop doing:
+> > * Work without thoroughly reviewing the requirements before starting.
+> > * Ignoring testing until the last minute.
 
 
 
