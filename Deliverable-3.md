@@ -151,9 +151,9 @@
 > > * Obstacle: I haven't been able to get accurate information from the analyzed CV files or photos.
 
 > > #### Samuel Rivero:
-> > * Last week: 
-> > * Current week: 
-> > * Obstacle: 
+> > * Last week: Worked on integrating the AI to fill out the form, which will later be used to generate curriculums. Improved the user interface to make it more intuitive and refined aspects of my assigned HU.
+> > * Current week: I will research and analyze how we can integrate all the code properly without errors. I’ll also work on fixing the issue with non-ASCII special characters when displaying the form.
+> > * Obstacle: Handling special characters and accented letters, as well as managing the output formats provided by the LLM to distribute the information into the proper form. Additionally, I encountered some logic errors in the code.
 
 > ###  5.3 Retrospectivee
 > >
