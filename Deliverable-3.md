@@ -136,9 +136,9 @@
 > > * 3. Do you have any obstacles?
 
 > > #### Luis Alejandro Castrillón:
-> > * Last week:
-> > * This week: 
-> > * Obstacle: 
+> > * Last week:I worked on integrating and refactoring the code scripts that were separated. Additionally, I worked on improvements for the login.
+> > * This week:I will continue organizing and improving the rest of the code little by little.
+> > * Obstacle: My basic programming knowledge has helped, but this project has been a big challenge because of the high learning curve in a short time due to the technologies we are currently using.
 
 > > #### Sara López Marín:
 > > * Last week: I worked on the resume upload interface, the integration of the other HUs, and we also worked to improve text extraction and CV generation.
